@@ -7,12 +7,12 @@ testimonials without waiting on me. Here's everything you need.
 
 ## Getting in
 
-1. Go to **[your-site]/admin**
-2. Click **Login with GitHub**
+1. Go to **https://practicalturnedmagic.netlify.app/admin**
+2. Click **Login with GitHub** and sign in as **practicalmagicsolutions**
 3. That's it — you'll see the editor.
 
-*(One-time setup: you'll need a free GitHub account, and I'll send you an invite
-to accept. After that, it's just the login button.)*
+The website, its code and its hosting are all yours now: the code lives in
+your GitHub account and the site runs on your Netlify account.
 
 Bookmark the /admin page so you don't have to remember it.
 
@@ -24,6 +24,12 @@ Everything lives under **Site Content → Rates, Notice & Testimonials**.
 
 Click into it, make your changes, then hit **Publish → Publish now** at the top.
 Your website updates itself in about a minute. Refresh the site to see it live.
+
+**Save up your changes.** Netlify's free plan gives you a monthly allowance, and
+every Publish uses a little of it (about 20 publishes a month, less on busy
+months). Make all your edits first, then publish once. If the allowance ever
+runs out, the site goes offline until the next month starts, so it's worth
+peeking at Netlify's usage page now and then.
 
 ---
 

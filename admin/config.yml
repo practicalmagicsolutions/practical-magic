@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: browerg/practical-magic
+  repo: practicalmagicsolutions/practical-magic
   branch: main
   base_url: https://api.netlify.com
 
